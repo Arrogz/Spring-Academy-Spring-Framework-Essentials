@@ -11,12 +11,14 @@ import rewards.internal.restaurant.JdbcRestaurantRepository;
 import rewards.internal.restaurant.RestaurantRepository;
 import rewards.internal.reward.JdbcRewardRepository;
 import rewards.internal.reward.RewardRepository;
+import org.springframework.transaction.annotation.EnableTransactionManagement;
 
 import javax.sql.DataSource;
 
 
 //	TODO-03: Add an annotation to enable Spring transaction
 
+@EnableTransactionManagement
 @Configuration
 public class RewardsConfig {
 
